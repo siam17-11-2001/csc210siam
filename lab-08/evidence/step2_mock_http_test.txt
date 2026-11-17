@@ -1,0 +1,3 @@
+PASS: RandomHexPrinter fetched the test endpoint and printed its hex response.
+PASS: RawRandomHexStreamer fetched twice, removed whitespace, and exited in test mode.
+NOTE: Test endpoint is local synthetic bytes; RANDOM.ORG was NOT contacted.

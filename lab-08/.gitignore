@@ -1,0 +1,8 @@
+# Compiled class files and temporary build output
+build/
+*.class
+# Editor/OS noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,3 @@
+PASS: Step 1 slider updates circle diameter.
+PASS: Step 6 Draw recomputes the logistic series.
+PASS: Step 6 iterations slider recomputes 350 values.
