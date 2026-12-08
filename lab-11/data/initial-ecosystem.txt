@@ -1,0 +1,8 @@
+rows=14 cols=24
+species=Bird name=Doel x=5 y=2 count=1 dna=635421
+species=Bird name=Doel x=6 y=2 count=11
+species=Bird name=Shalik x=15 y=8 count=12
+species=Fish name=Rui x=20 y=5 count=12
+species=Fish name=Katla x=10 y=12 count=12
+species=Mammal name=Chhagol x=10 y=8 count=12
+species=Mammal name=Goru x=21 y=3 count=12
